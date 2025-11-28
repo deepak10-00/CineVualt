@@ -1,0 +1,475 @@
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "tagline": "Your mind is the scene of the crime.",
+    "overview": "Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task considered to be impossible: \"inception\", the implantation of another person's idea into a target's subconscious.",
+    "poster_path": "https://placehold.co/500x750/1e3a8a/ffffff?text=Inception&font=roboto",
+    "backdrop_path": "https://placehold.co/1920x1080/0f172a/64748b?text=Inception",
+    "release_date": "2010-07-15",
+    "vote_average": 8.8,
+    "vote_count": 34567,
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "runtime": 148,
+    "director": "Christopher Nolan",
+    "cast": [
+      {
+        "name": "Leonardo DiCaprio",
+        "character": "Dom Cobb"
+      },
+      {
+        "name": "Joseph Gordon-Levitt",
+        "character": "Arthur"
+      },
+      {
+        "name": "Elliot Page",
+        "character": "Ariadne"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "The Dark Knight",
+    "tagline": "Why So Serious?",
+    "overview": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets.",
+    "poster_path": "https://placehold.co/500x750/1a1a1a/fbbf24?text=The+Dark+Knight&font=roboto",
+    "backdrop_path": "https://placehold.co/1920x1080/0a0a0a/fbbf24?text=The+Dark+Knight",
+    "release_date": "2008-07-14",
+    "vote_average": 9.0,
+    "vote_count": 30678,
+    "genres": [
+      "Drama",
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "runtime": 152,
+    "director": "Christopher Nolan",
+    "cast": [
+      {
+        "name": "Christian Bale",
+        "character": "Bruce Wayne / Batman"
+      },
+      {
+        "name": "Heath Ledger",
+        "character": "Joker"
+      },
+      {
+        "name": "Aaron Eckhart",
+        "character": "Harvey Dent"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Interstellar",
+    "tagline": "Mankind was born on Earth. It was never meant to die here.",
+    "overview": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage.",
+    "poster_path": "https://placehold.co/500x750/0c4a6e/e0f2fe?text=Interstellar&font=roboto",
+    "backdrop_path": "https://placehold.co/1920x1080/082f49/bae6fd?text=Interstellar",
+    "release_date": "2014-11-05",
+    "vote_average": 8.6,
+    "vote_count": 32567,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Science Fiction"
+    ],
+    "runtime": 169,
+    "director": "Christopher Nolan",
+    "cast": [
+      {
+        "name": "Matthew McConaughey",
+        "character": "Cooper"
+      },
+      {
+        "name": "Anne Hathaway",
+        "character": "Brand"
+      },
+      {
+        "name": "Jessica Chastain",
+        "character": "Murph"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Parasite",
+    "tagline": "Act like you own the place.",
+    "overview": "All unemployed, Ki-taek's family takes peculiar interest in the wealthy and glamorous Parks for their livelihood until they get entangled in an unexpected incident.",
+    "poster_path": "https://placehold.co/500x750/1e1b4b/e0e7ff?text=Parasite&font=roboto",
+    "backdrop_path": "https://placehold.co/1920x1080/312e81/e0e7ff?text=Parasite",
+    "release_date": "2019-05-30",
+    "vote_average": 8.5,
+    "vote_count": 16789,
+    "genres": [
+      "Comedy",
+      "Thriller",
+      "Drama"
+    ],
+    "runtime": 132,
+    "director": "Bong Joon-ho",
+    "cast": [
+      {
+        "name": "Song Kang-ho",
+        "character": "Ki-taek"
+      },
+      {
+        "name": "Lee Sun-kyun",
+        "character": "Dong-ik"
+      },
+      {
+        "name": "Cho Yeo-jeong",
+        "character": "Yeon-kyo"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Spirited Away",
+    "tagline": "The tunnel led Chihiro to a mysterious town...",
+    "overview": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family.",
+    "poster_path": "https://placehold.co/500x750/7c2d12/fed7aa?text=Spirited+Away&font=roboto",
+    "backdrop_path": "https://placehold.co/1920x1080/9a3412/fed7aa?text=Spirited+Away",
+    "release_date": "2001-07-20",
+    "vote_average": 8.6,
+    "vote_count": 14567,
+    "genres": [
+      "Animation",
+      "Family",
+      "Fantasy"
+    ],
+    "runtime": 125,
+    "director": "Hayao Miyazaki",
+    "cast": [
+      {
+        "name": "Rumi Hiiragi",
+        "character": "Chihiro Ogino (voice)"
+      },
+      {
+        "name": "Miyu Irino",
+        "character": "Haku (voice)"
+      },
+      {
+        "name": "Mari Natsuki",
+        "character": "Yubaba (voice)"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Dune: Part Two",
+    "tagline": "Long live the fighters.",
+    "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a warpath of revenge against the conspirators who destroyed his family.",
+    "poster_path": "https://placehold.co/500x750/713f12/fef3c7?text=Dune+Part+Two&font=roboto",
+    "backdrop_path": "https://placehold.co/1920x1080/854d0e/fef3c7?text=Dune+Part+Two",
+    "release_date": "2024-02-27",
+    "vote_average": 8.4,
+    "vote_count": 3456,
+    "genres": [
+      "Science Fiction",
+      "Adventure"
+    ],
+    "runtime": 166,
+    "director": "Denis Villeneuve",
+    "cast": [
+      {
+        "name": "Timothée Chalamet",
+        "character": "Paul Atreides"
+      },
+      {
+        "name": "Zendaya",
+        "character": "Chani"
+      },
+      {
+        "name": "Rebecca Ferguson",
+        "character": "Lady Jessica"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "The Matrix",
+    "tagline": "Welcome to the Real World.",
+    "overview": "Set in the 22nd century, The Matrix tells the story of a computer hacker who joins a group of underground insurgents fighting the vast and powerful computers who now rule the earth.",
+    "poster_path": "https://placehold.co/500x750/064e3b/6ee7b7?text=The+Matrix&font=roboto",
+    "backdrop_path": "https://placehold.co/1920x1080/065f46/6ee7b7?text=The+Matrix",
+    "release_date": "1999-03-30",
+    "vote_average": 8.7,
+    "vote_count": 24567,
+    "genres": [
+      "Action",
+      "Science Fiction"
+    ],
+    "runtime": 136,
+    "director": "Lana Wachowski",
+    "cast": [
+      {
+        "name": "Keanu Reeves",
+        "character": "Neo"
+      },
+      {
+        "name": "Laurence Fishburne",
+        "character": "Morpheus"
+      },
+      {
+        "name": "Carrie-Anne Moss",
+        "character": "Trinity"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Pulp Fiction",
+    "tagline": "Just because you are a character doesn't mean you have character.",
+    "overview": "A burger-loving hit man, his philosophical partner, a drug-addled gangster's moll and a washed-up boxer converge in this sprawling, comedic crime caper.",
+    "poster_path": "https://placehold.co/500x750/7f1d1d/fecaca?text=Pulp+Fiction&font=roboto",
+    "backdrop_path": "https://placehold.co/1920x1080/991b1b/fecaca?text=Pulp+Fiction",
+    "release_date": "1994-10-14",
+    "vote_average": 8.9,
+    "vote_count": 26789,
+    "genres": [
+      "Thriller",
+      "Crime"
+    ],
+    "runtime": 154,
+    "director": "Quentin Tarantino",
+    "cast": [
+      {
+        "name": "John Travolta",
+        "character": "Vincent Vega"
+      },
+      {
+        "name": "Samuel L. Jackson",
+        "character": "Jules Winnfield"
+      },
+      {
+        "name": "Uma Thurman",
+        "character": "Mia Wallace"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "The Shawshank Redemption",
+    "tagline": "Fear can hold you prisoner. Hope can set you free.",
+    "overview": "Framed in the 1940s for the double murder of his wife and her lover, upstanding banker Andy Dufresne begins a new life at the Shawshank prison.",
+    "poster_path": "https://placehold.co/500x750/1e40af/dbeafe?text=Shawshank&font=roboto",
+    "backdrop_path": "https://placehold.co/1920x1080/1e3a8a/dbeafe?text=Shawshank+Redemption",
+    "release_date": "1994-09-23",
+    "vote_average": 9.3,
+    "vote_count": 25678,
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "runtime": 142,
+    "director": "Frank Darabont",
+    "cast": [
+      {
+        "name": "Tim Robbins",
+        "character": "Andy Dufresne"
+      },
+      {
+        "name": "Morgan Freeman",
+        "character": "Ellis Boyd 'Red' Redding"
+      },
+      {
+        "name": "Bob Gunton",
+        "character": "Warden Norton"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Fight Club",
+    "tagline": "Mischief. Mayhem. Soap.",
+    "overview": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy.",
+    "poster_path": "https://placehold.co/500x750/831843/fce7f3?text=Fight+Club&font=roboto",
+    "backdrop_path": "https://placehold.co/1920x1080/9f1239/fce7f3?text=Fight+Club",
+    "release_date": "1999-10-15",
+    "vote_average": 8.8,
+    "vote_count": 28901,
+    "genres": [
+      "Drama"
+    ],
+    "runtime": 139,
+    "director": "David Fincher",
+    "cast": [
+      {
+        "name": "Edward Norton",
+        "character": "The Narrator"
+      },
+      {
+        "name": "Brad Pitt",
+        "character": "Tyler Durden"
+      },
+      {
+        "name": "Helena Bonham Carter",
+        "character": "Marla Singer"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Forrest Gump",
+    "tagline": "Life is like a box of chocolates.",
+    "overview": "A man with a low IQ has accomplished great things in his life and been present during significant historic events—in each case, far exceeding what anyone imagined he could do.",
+    "poster_path": "https://placehold.co/500x750/15803d/bbf7d0?text=Forrest+Gump&font=roboto",
+    "backdrop_path": "https://placehold.co/1920x1080/166534/bbf7d0?text=Forrest+Gump",
+    "release_date": "1994-07-06",
+    "vote_average": 8.8,
+    "vote_count": 25890,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "runtime": 142,
+    "director": "Robert Zemeckis",
+    "cast": [
+      {
+        "name": "Tom Hanks",
+        "character": "Forrest Gump"
+      },
+      {
+        "name": "Robin Wright",
+        "character": "Jenny Curran"
+      },
+      {
+        "name": "Gary Sinise",
+        "character": "Lieutenant Dan Taylor"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "The Godfather",
+    "tagline": "An offer you can't refuse.",
+    "overview": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.",
+    "poster_path": "https://placehold.co/500x750/422006/fef08a?text=The+Godfather&font=roboto",
+    "backdrop_path": "https://placehold.co/1920x1080/713f12/fef08a?text=The+Godfather",
+    "release_date": "1972-03-14",
+    "vote_average": 9.2,
+    "vote_count": 18900,
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "runtime": 175,
+    "director": "Francis Ford Coppola",
+    "cast": [
+      {
+        "name": "Marlon Brando",
+        "character": "Don Vito Corleone"
+      },
+      {
+        "name": "Al Pacino",
+        "character": "Michael Corleone"
+      },
+      {
+        "name": "James Caan",
+        "character": "Sonny Corleone"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Gladiator",
+    "tagline": "What we do in life echoes in eternity.",
+    "overview": "In the year 180, the death of emperor Marcus Aurelius throws the Roman Empire into chaos. Maximus is one of the Roman army's most capable and trusted generals and a key advisor to the emperor.",
+    "poster_path": "https://placehold.co/500x750/7c2d12/fef3c7?text=Gladiator&font=roboto",
+    "backdrop_path": "https://placehold.co/1920x1080/92400e/fef3c7?text=Gladiator",
+    "release_date": "2000-05-01",
+    "vote_average": 8.5,
+    "vote_count": 15670,
+    "genres": [
+      "Action",
+      "Drama",
+      "Adventure"
+    ],
+    "runtime": 155,
+    "director": "Ridley Scott",
+    "cast": [
+      {
+        "name": "Russell Crowe",
+        "character": "Maximus"
+      },
+      {
+        "name": "Joaquin Phoenix",
+        "character": "Commodus"
+      },
+      {
+        "name": "Connie Nielsen",
+        "character": "Lucilla"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Avatar",
+    "tagline": "Enter the World of Pandora.",
+    "overview": "In the 22nd century, a paraplegic Marine is dispatched to the moon Pandora on a unique mission, but becomes torn between following orders and protecting an alien civilization.",
+    "poster_path": "https://placehold.co/500x750/0c4a6e/bae6fd?text=Avatar&font=roboto",
+    "backdrop_path": "https://placehold.co/1920x1080/075985/bae6fd?text=Avatar",
+    "release_date": "2009-12-10",
+    "vote_average": 7.9,
+    "vote_count": 28900,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Science Fiction"
+    ],
+    "runtime": 162,
+    "director": "James Cameron",
+    "cast": [
+      {
+        "name": "Sam Worthington",
+        "character": "Jake Sully"
+      },
+      {
+        "name": "Zoe Saldana",
+        "character": "Neytiri"
+      },
+      {
+        "name": "Sigourney Weaver",
+        "character": "Dr. Grace Augustine"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Titanic",
+    "tagline": "Nothing on Earth could come between them.",
+    "overview": "101-year-old Rose DeWitt Bukater tells the story of her life aboard the Titanic, 84 years later. A young Rose boards the ship with her mother and fiancé. Meanwhile, Jack Dawson and Fabrizio De Rossi win third-class tickets aboard the ship.",
+    "poster_path": "https://placehold.co/500x750/1e3a8a/bfdbfe?text=Titanic&font=roboto",
+    "backdrop_path": "https://placehold.co/1920x1080/1e40af/bfdbfe?text=Titanic",
+    "release_date": "1997-11-18",
+    "vote_average": 7.9,
+    "vote_count": 23450,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "runtime": 194,
+    "director": "James Cameron",
+    "cast": [
+      {
+        "name": "Leonardo DiCaprio",
+        "character": "Jack Dawson"
+      },
+      {
+        "name": "Kate Winslet",
+        "character": "Rose DeWitt Bukater"
+      },
+      {
+        "name": "Billy Zane",
+        "character": "Cal Hockley"
+      }
+    ]
+  }
+]
