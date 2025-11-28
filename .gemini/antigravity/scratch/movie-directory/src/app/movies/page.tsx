@@ -1,34 +1,67 @@
-import { getMovies, searchMovies } from "@/lib/movies"
+"use client"
+
+import { useState, useEffect } from 'react'
+import { getMovies } from "@/lib/movies"
 import { MovieCard } from "@/components/movie-card"
-import { Input } from "@/components/ui/input"
+import { SearchBar } from "@/components/search-bar"
+import { FilterPanel } from "@/components/filter-panel"
 import { BreadcrumbNav } from "@/components/breadcrumb-nav"
 import { PageHeader } from "@/components/page-header"
-import { Search } from "lucide-react"
+import { searchMovies, filterMovies, sortMovies, getAllGenres, getYearRange, FilterOptions } from "@/lib/search"
+import { Movie } from "@/lib/types"
+import { motion } from 'framer-motion'
+import { staggerContainer, fadeInUp } from '@/lib/animations'
 
-interface MoviesPageProps {
-    searchParams: Promise<{
-        q?: string
-        genre?: string
-        sort?: string
-    }>
-}
+export default function MoviesPage() {
+    const [allMovies, setAllMovies] = useState<Movie[]>([])
+    const [displayedMovies, setDisplayedMovies] = useState<Movie[]>([])
+    const [searchQuery, setSearchQuery] = useState('')
+    const [filters, setFilters] = useState<Partial<FilterOptions>>({})
+    const [sortBy, setSortBy] = useState<FilterOptions['sortBy']>('popularity')
+    const [availableGenres, setAvailableGenres] = useState<string[]>([])
+    const [yearRange, setYearRange] = useState<[number, number]>([1990, 2024])
 
-export default async function MoviesPage({ searchParams }: MoviesPageProps) {
-    const { q: query, genre, sort } = await searchParams
+    useEffect(() => {
+        async function loadMovies() {
+            const movies = await getMovies()
+            setAllMovies(movies)
+            setDisplayedMovies(movies)
+            setAvailableGenres(getAllGenres(movies))
+            setYearRange(getYearRange(movies))
+        }
+        loadMovies()
+    }, [])
 
-    let movies = query ? await searchMovies(query) : await getMovies()
+    useEffect(() => {
+        let result = allMovies
 
-    if (genre && genre !== "All") {
-        movies = movies.filter((movie) => movie.genres.includes(genre))
+        // Apply search
+        if (searchQuery) {
+            result = searchMovies(result, searchQuery)
+        }
+
+        // Apply filters
+        if (filters.genres && filters.genres.length > 0) {
+            result = filterMovies(result, filters)
+        }
+
+        // Apply sorting
+        result = sortMovies(result, sortBy)
+
+        setDisplayedMovies(result)
+    }, [searchQuery, filters, sortBy, allMovies])
+
+    const handleSearch = (query: string) => {
+        setSearchQuery(query)
     }
 
-    if (sort === "rating") {
-        movies.sort((a, b) => b.vote_average - a.vote_average)
-    } else if (sort === "year") {
-        movies.sort((a, b) => new Date(b.release_date).getTime() - new Date(a.release_date).getTime())
+    const handleFilterChange = (newFilters: Partial<FilterOptions>) => {
+        setFilters(prev => ({ ...prev, ...newFilters }))
     }
 
-    const allGenres = Array.from(new Set((await getMovies()).flatMap(m => m.genres))).sort()
+    const handleSortChange = (newSortBy: FilterOptions['sortBy']) => {
+        setSortBy(newSortBy)
+    }
 
     return (
         <div className="min-h-screen">
@@ -36,34 +69,50 @@ export default async function MoviesPage({ searchParams }: MoviesPageProps) {
 
             <PageHeader
                 title="All Movies"
-                description="Explore our complete collection of movies"
+                description={`Explore our complete collection of ${allMovies.length} movies`}
             >
-                <form className="flex gap-2 w-full md:w-auto">
-                    <div className="relative flex-1 md:w-[300px]">
-                        <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
-                        <Input
-                            name="q"
-                            placeholder="Search movies..."
-                            defaultValue={query}
-                            className="pl-9"
-                        />
-                    </div>
-                </form>
+                <SearchBar movies={allMovies} onSearch={handleSearch} />
             </PageHeader>
 
-            <div className="container py-8">
-                <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6">
-                    {movies.map((movie) => (
-                        <MovieCard key={movie.id} movie={movie} />
-                    ))}
-                </div>
+            <div className="container py-8 space-y-8">
+                <FilterPanel
+                    availableGenres={availableGenres}
+                    yearRange={yearRange}
+                    onFilterChange={handleFilterChange}
+                    onSortChange={handleSortChange}
+                />
 
-                {movies.length === 0 && (
-                    <div className="text-center py-20 text-muted-foreground">
-                        <p className="text-lg">No movies found.</p>
-                        {query && (
-                            <p className="text-sm mt-2">Try searching with different keywords.</p>
+                <motion.div
+                    variants={staggerContainer}
+                    initial="hidden"
+                    animate="visible"
+                    className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6"
+                >
+                    {displayedMovies.map((movie) => (
+                        <motion.div key={movie.id} variants={fadeInUp}>
+                            <MovieCard movie={movie} />
+                        </motion.div>
+                    ))}
+                </motion.div>
+
+                {displayedMovies.length === 0 && (
+                    <motion.div
+                        initial={{ opacity: 0, y: 20 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        className="text-center py-20 text-muted-foreground"
+                    >
+                        <p className="text-lg font-medium">No movies found</p>
+                        {searchQuery && (
+                            <p className="text-sm mt-2">
+                                Try searching with different keywords or adjusting your filters
+                            </p>
                         )}
+                    </motion.div>
+                )}
+
+                {displayedMovies.length > 0 && (
+                    <div className="text-center text-sm text-muted-foreground">
+                        Showing {displayedMovies.length} of {allMovies.length} movies
                     </div>
                 )}
             </div>

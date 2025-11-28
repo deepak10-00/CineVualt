@@ -36,7 +36,14 @@ export async function getSimilarMovies(id: number): Promise<Movie[]> {
     if (!movie) return []
 
     const allMovies = await getMovies()
+
     return allMovies
-        .filter(m => m.id !== id && m.genres.some(g => movie.genres.includes(g)))
+        .filter(m => m.id !== id)
+        .map(m => ({
+            ...m,
+            matchScore: m.genres.filter(g => movie.genres.includes(g)).length
+        }))
+        .filter(m => m.matchScore > 0)
+        .sort((a, b) => b.matchScore - a.matchScore) // Sort by most matching genres
         .slice(0, 4)
 }

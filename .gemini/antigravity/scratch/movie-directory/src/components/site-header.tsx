@@ -1,44 +1,86 @@
+"use client"
+
 import Link from "next/link"
-import { Film, Sparkles } from "lucide-react"
+import { Film, Menu } from "lucide-react"
+import { Button } from "@/components/ui/button"
 import { ThemeToggle } from "@/components/theme-toggle"
+import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
+import { useState, useEffect } from "react"
+import { SearchBar } from "@/components/search-bar"
+import { getMovies } from "@/lib/movies"
+import { Movie } from "@/lib/types"
 
 export function SiteHeader() {
+    const [isOpen, setIsOpen] = useState(false)
+    const [movies, setMovies] = useState<Movie[]>([])
+
+    useEffect(() => {
+        getMovies().then(setMovies)
+    }, [])
+
     return (
-        <header className="sticky top-0 z-50 w-full border-b bg-gradient-to-r from-background via-background/95 to-background backdrop-blur-xl supports-[backdrop-filter]:bg-background/80">
-            <div className="container flex h-16 items-center">
-                <div className="mr-4 flex">
-                    <Link href="/" className="mr-6 flex items-center space-x-2 group">
-                        <div className="relative">
-                            <Film className="h-6 w-6 text-primary transition-transform group-hover:scale-110" />
-                            <Sparkles className="h-3 w-3 text-yellow-500 absolute -top-1 -right-1 animate-pulse" />
-                        </div>
-                        <span className="hidden font-bold text-xl bg-gradient-to-r from-primary to-purple-600 bg-clip-text text-transparent sm:inline-block">
-                            CineVault
-                        </span>
+        <header className="sticky top-0 z-50 w-full border-b bg-background/80 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+            <div className="container flex h-16 items-center justify-between gap-4">
+                <div className="flex items-center gap-6 md:gap-10">
+                    <Link href="/" className="flex items-center space-x-2">
+                        <Film className="h-6 w-6" />
+                        <span className="font-bold inline-block">CineVault</span>
                     </Link>
-                    <nav className="flex items-center space-x-6 text-sm font-medium">
+                    <nav className="hidden md:flex gap-6">
                         <Link
                             href="/movies"
-                            className="transition-colors hover:text-primary text-foreground/80 relative group"
+                            className="flex items-center text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
                         >
                             Movies
-                            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all group-hover:w-full"></span>
                         </Link>
                         <Link
-                            href="/collections/top-rated"
-                            className="transition-colors hover:text-primary text-foreground/80 relative group"
+                            href="/movies?sort=rating"
+                            className="flex items-center text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
                         >
-                            Collections
-                            <span className="absolute -bottom-1 left-0 w-0.5 bg-primary transition-all group-hover:w-full"></span>
+                            Top Rated
                         </Link>
                     </nav>
                 </div>
-                <div className="flex flex-1 items-center justify-end space-x-2">
-                    <nav className="flex items-center space-x-2">
-                        <ThemeToggle />
-                    </nav>
+
+                <div className="flex flex-1 items-center justify-end gap-4">
+                    <div className="hidden md:block w-full max-w-sm">
+                        <SearchBar movies={movies} />
+                    </div>
+
+                    <ThemeToggle />
+
+                    <Sheet open={isOpen} onOpenChange={setIsOpen}>
+                        <SheetTrigger asChild>
+                            <Button variant="ghost" size="icon" className="md:hidden">
+                                <Menu className="h-5 w-5" />
+                                <span className="sr-only">Toggle menu</span>
+                            </Button>
+                        </SheetTrigger>
+                        <SheetContent side="right">
+                            <nav className="flex flex-col gap-4 mt-8">
+                                <Link
+                                    href="/movies"
+                                    className="text-lg font-medium"
+                                    onClick={() => setIsOpen(false)}
+                                >
+                                    Movies
+                                </Link>
+                                <Link
+                                    href="/movies?sort=rating"
+                                    className="text-lg font-medium"
+                                    onClick={() => setIsOpen(false)}
+                                >
+                                    Top Rated
+                                </Link>
+                                <div className="pt-4">
+                                    <SearchBar movies={movies} />
+                                </div>
+                            </nav>
+                        </SheetContent>
+                    </Sheet>
                 </div>
             </div>
         </header>
     )
 }
+
